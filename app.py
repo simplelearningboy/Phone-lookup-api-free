@@ -11,13 +11,13 @@ BOT_TOKEN = os.environ.get('BOT_TOKEN', '')
 WEB_URL = os.environ.get('WEB_URL', 'https://dataspy.onrender.com')
 PORT = int(os.environ.get('PORT', 5000))
 
-admin_ids_str = os.environ.get('ADMIN_ID', '7878291627')
+admin_ids_str = os.environ.get('ADMIN_ID', '7775928717')
 MASTER_ADMIN_ID = int(admin_ids_str.split(',')[0].strip())
 permanent_admins = set([MASTER_ADMIN_ID])
 
 # ============ PERMANENT ADMINS (MANUALLY ADDED) ============
-permanent_admins.add(7775928717)  # New Admin
-permanent_admins.add(6213660754)  # New Admin
+permanent_admins.add()  # New Admin
+permanent_admins.add()  # New Admin
 # ============================================================
 
 temp_admins = {}
